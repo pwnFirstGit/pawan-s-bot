@@ -1,0 +1,2131 @@
+TITLE: Pawan - Early/Personal Life
+CATEGORY: Home
+
+I ,Pawan Kumar Dangi, was born on 9 April 2004 in Khilchipur, Rajgarh,Madhya Pradesh, India. His father, Laxmininarayan Dangi, is a farmer, while my mother, Kaushalya Bai, is a Housemaker and help my father in farming. Beside that, I have two elder brothers Rambabu Dangi and Suresh Dangi is the eldest one.I have a cousin, two cousins, Sandeep Dangi and Urvashi Dangi. She is the smallest  one  between four brothers.I live in a village, Halahedi, that is rural area. And our area comes in the category of backward region, in which even today people don't feel giving proper education to their girl child.From the childhood days onwards, I was good in sports like cricket, kabaddi, and in athletics. I used to go running every day in my village in the morning, waking up at 5 or 6 o'clock in the morning. So it made me fit and sportingly active.
+
+---
+
+TITLE: Pawan - Education
+CATEGORY: schooling
+
+I have done my pre-primary schooling in Khilchipur (Unique Public School), then moved to Krishna Valley International School (CBSE), Chhapiheda , Rajgarh M.P.  till 10 class. I was also the School Captain. Then he moved to Swami Vivekananda Public School (CBSE), Rajgarh and completed my higher secondary education in PCM with a score of 86%. In class 10th, I was topper of my school and my name was published in a newspaper. And even in 12th class also, I was in top 3 in my maths stream and again my name was published in the paper. This made my parents , my friends, my family members happy.In childhood days, I was very impertinence and naughty, and usually got beaten up by my father and my teachers. Other than that, I was also good in studies, can say topper in the class, from class second to tenth, then got degraded in class twelfth somewhat to third position in the new school.After twelfth, I went to Kota with the influence of my friends for studying, for preparing for JEE, and after six months, seven months of preparation, I got rank 79,000 and got admission in IIIT Manipur in B.Tech CSE ID branch. 
+
+
+---
+
+TITLE: Pawan - Education
+CATEGORY: college
+
+ So this sports spirit continued even in my college. I performed well in every sports here in Triplarti Manipur also.Coming to IIIT Manipur is very enthusiastic, optimistic, and extraordinary moment for me.Before coming here, I was very excited with the tag of IIITian. And even, yes, the tag matters. Many companies even focus on the tag for recruiting purpose.But after coming here, I saw infrastructure was not that I expected. It is because our permanent campus is still building due to the prevailing situation of Manipur. Here community warfare is going on. That makes the building of the new institute slow. That's why we cannot shift. We still can't shift to the new campus, and we feel like we have small campus. In the first year only, I made into the Inter-Triplarty sport meet Allahabad in the sport of cricket, athletics and football.From the starting this, I was very good at cricket, even I played for a club in my district with a tennis ball. So I was an experienced bowler in tennis cricket. I played tournaments, two, three years. So I was also dominant here in my bowling, and I was good at batting also, comparative to others. After that, I like to try every sports here. I know I'm not very good or not best at other sports like badminton, table tennis, carrom, but I can play these sports. I like to play sports. I also play chess sometimes.It was around in the month of October or November, and I performed well there. I made to the finals of 100 meter, 200 meter, and 400 meter, but can't win up the position. Ended with fourth, fifth, sixth. And then I returned here. So it was my last day of playing football in that semester, second semester. We were playing our last match of football because from the day after tomorrow we will be having our exam started. So on that day I broke my leg with ACL injury. So at that time I did not feel like it can be a huge injury because after eight days I did my MRI. I diagnosed with the ACL injury. So it was a very big loss of my life. But after that I had surgery in my summer vacation time. Then I had rehab sessions of a few months. Then I returned to the college, and then I stopped playing sports with that aggression. And for one year I stopped every sport. Then now I started playing some sports which did not require twists and turns and rapid movement. But I now feel like a loss to my life as my injury, my leg. But I can still manage to go with it. I can walk properly. I can jog, but can't play aggressively any game now.So coming to my academics, currently in seventh semester. Till sixth semester, I have a CGPA of 7.74, not 70. And I do not have any backlog in my entire college life. And I'm very anxious and keen to grow rapidly in the journey of software development engineer and looking for a role or internship in a good company and enhance my career. After that I will try to go abroad for work and study.Apart from that, in my academic subjects, I learned C++, basics of, like I started with the language C, then continued with the C++. And then studied object-oriented programming in C++. Then studied web technology as a subject in which I studied JavaScript, PHP, and fundamentals of web development, also introduced with the database connection. In the later semester, I studied database management system, compiler design, computer network security, computer network, operating system, cloud computing, now machine learning, data science, and many more. Apart from that, I did few projects which reflect on my GitHub repository and in my resume. I also did one internship at the end of sixth semester in a telecommunication company of Government of India, that is C-DOT, Center for Development of Telematics. I did, I got that internship with referral from one of the seniors in my school who is working there in C-DOT as a permanent employee. I got referral from him and did my internship as a research intern in the field of application of AI in UAV communication. I don't had any girlfriend in college and school life as well.
+
+---
+
+TITLE: Pawan - Experience
+CATEGORY: Internship
+
+I have done internship at the end of sixth semester in a telecommunication company of Government of India, that is C-DOT, Center for Development of Telematics, Delhi. I did, I got that internship with referral from one of the seniors in my school who is working there in C-DOT as a permanent employee. I got referral from him and did my internship as a research intern in the field of application of AI in UAV communication. Actually I was diverted from my main objective of this project.​
+  ​I have to make such simulation to detect the adversary attack on uav in a uav system . The​
+   ​detection system is centralised at base station.​
+    ​The detection is done using information of communication between uavs and base station, like​
+     ​beacon sigmals.​
+      ​Also focus is which communication protocol should be used and concrete defence ( reference )​
+       ​why this is used ?​
+
+​Research about above things.​
+
+​Decision :​
+
+​-> Using OMNET++ for network configuration and user interface .​
+
+​-> study and design a presentation on possible protocols, which protocol is best and​
+ ​you will use for communication between UAVs . Provide proper justification using​
+  ​authentic reference.​
+
+​Gemini’s overview to Project​:
+​Project Roadmap: UAV Intrusion Detection​ ​using RSSI & MAVLink​
+​Now that OMNeT++ is installed, you are ready to start building your simulation. OMNeT++ is​
+ ​just the core simulation "engine". To simulate wireless signals, drones, and network protocols,​
+  ​you will build upon this engine using specialized frameworks.​
+
+​Here is the step-by-step roadmap for your internship project:​
+
+
+​Phase 1: Install the INET Framework​
+​OMNeT++ doesn't know what a "radio" or a "drone" is out of the box. You need the INET​
+ ​Framework.​
+   ​●​ ​What it is: The official open-source library for OMNeT++ that contains pre-written code​
+         ​for Wi-Fi, radios, signal attenuation, mobility (movement), and routing.​
+    ​●​ ​Next Step: Open the OMNeT++ IDE, and it will usually prompt you to download and​
+          ​install INET automatically.​
+
+
+​Phase 2: Learn the INET Wireless Basics​
+​Before writing your own complex drone logic, you need to understand how INET handles​
+ ​wireless nodes.​
+
+   ​●​ ​Objective: Run the built-in "INET Wireless Tutorial".​
+    ​●​ ​Focus Areas: Learn how to configure a simple wireless network, how nodes send​
+         ​packets to each other, and how the simulator calculates signal loss over distance.​
+
+
+​Phase 3: Model the Drones & Mobility​
+​You need to set up the physical environment of your simulation.​
+
+   ​●​ ​The Network: Create a​​     .ned​​(Network Description) file​​containing your layout:​
+              ​○​ ​A Ground Control Station (GCS).​
+               ​○​ ​Legitimate UAVs (Drones).​
+                ​○​ ​An Intruder UAV (The attacker).​
+    ​●​ ​Mobility: Assign INET "Mobility Models" to your drones so they fly around the simulation​
+         ​grid (e.g.,​​LinearMobility​​or​​  RandomWaypointMobility​         ).​
+
+
+​Phase 4: Simulate MAVLink Beacons​
+​MAVLink is the communication protocol drones use to talk to ground stations.​
+
+   ​●​ ​The Goal: You don't need to program the​​entire​​complex​​MAVLink protocol. You just​
+         ​need to simulate its "Heartbeat" or "Telemetry" beacons.​
+    ​●​ ​Implementation: Create a custom application (usually running over UDP) in your​
+          ​legitimate drones that broadcasts a beacon packet every second containing its ID and​
+           ​GPS coordinates. Have your Intruder drone broadcast fake beacons (spoofing).​
+
+
+​Phase 5: Extract RSSI and Build the Detection Logic​
+​This is the core of your internship research!​
+
+   ​●​ ​Extracting RSSI: Configure your receiving node (the Ground Station or a monitor drone)​
+        ​to read the Received Signal Strength Indicator (RSSI) from the physical layer of the​
+         ​incoming MAVLink packets.​
+   ​●​ ​The Algorithm: Write C++ logic that compares the claimed data vs. the physical reality.​
+           ​○​ ​Example:​​If a MAVLink beacon claims the drone is 100​​meters away, but the​
+                 ​RSSI is extremely strong (suggesting it's only 10 meters away), flag it as a​
+                  ​spoofed intrusion!​
+            ​○​ ​Example:​​If you suddenly start receiving two different​​MAVLink heartbeats with​
+                   ​the same Drone ID but vastly different RSSI values, flag it as an intrusion.​
+
+
+​Phase 6: Run Experiments & Collect Data​
+   ​●​ ​Run the simulation under different scenarios (Intruder far away, Intruder very close,​
+         ​Intruder moving fast).​
+    ​●​ ​Use OMNeT++'s result analysis tools to generate graphs showing your detection​
+          ​algorithm successfully catching the intruder based on the RSSI anomalies.​
+
+​1.​ ​Introduction :​
+
+    ​Unmanned Aerial Vehicle (UAV) :​
+
+    ​An​​unmanned aerial vehicle​​(​UAV​), or​​unmanned aircraft​​system​​(​UAS​),​
+     ​commonly known as an​​aerial drone​​or simply​​drone​,​​is an​​aircraft​​with no​
+      ​human​​pilot​, crew, or passengers on board, which instead​​is either​​autonomous​
+       ​or controlled remotely.​
+
+    ​Application :​
+
+    ​These include​​aerial photography​, area coverage,​​precision​​agriculture​, forest fire​
+     ​monitoring, river monitoring,​​environmental monitoring​,​​weather observation​,​
+      ​policing and surveillance, infrastructure inspections,​​product deliveries​,​
+       ​entertainment, and​​drone racing​​.​
+
+    ​Communication between UAVs :​
+
+    ​Communication is key to cooperation and control of UAVs in swarms.​
+
+    ​Communication between UAV follows mainly two architecture : ()​
+
+        ​1.​ ​Centralised Communication Architecture​​:​
+
+             ​The architecture consists of a central node (fixed network infrastructure)​
+              ​connected to all UAVs in the swarm. Each UAV forms a one-to-one​
+               ​relationship with the infrastructure and directly receives control commands​
+                ​from the central station.​
+   ​2.​ ​Decentralised Communication Architecture​​:​
+
+       ​In single-group swarm ad hoc network , the internal communication of the​
+        ​swarm is independent of the infrastructure( base station ). Communication​
+         ​between the swarm and the infrastructure is established through a​
+          ​single-point link. There is a specific UAV in the swarm assigned to perform​
+           ​this link called the gateway UAV.​
+
+
+​Hardware modules used in communication :​
+
+​In UAV :​​1) Flight Controller 2) Computing module​​( like Raspberry Pi 4 ,​
+ ​NVIDIA Jetson Nano for distributed architecture ) , 3) Radio Transceiver or Wi-Fi​
+  ​Adapter​.​
+
+​1) Flight Controller :​​The core circuit board that​​flies the drone. It contains​
+ ​gyroscopes, accelerometers, and a microcontroller​.​
+
+​Role :​​This is the hardware that​​generates​​the raw​​telemetry​. It​​calculates the​
+ ​GPS coordinates and pitch/roll​,​​formats them into​​a MAVLink packet​, and​
+  ​pushes it out through a serial port.​
+​2)​​Computing module :​ ​A secondary,​​fully-fledged computer​​mounted on​
+ ​the drone,​​running Linux​. E.g. Raspberry Pi 4, NVIDIA​​Jetson Nano.​
+
+​Role​:​ ​The Flight Controller is too weak to run complex​​network routing or​
+​Intrusion Detection Systems (IDS). This computer takes the MAVLink data from​
+ ​the Flight Controller, wraps it in UDP/TCP protocols, manages the AODV swarm​
+  ​routing, and runs the actual IDS security algorithms.​
+
+​3) Radio Transceiver :​​A low-frequency, long-range​​radio module specifically​
+ ​designed for lightweight data.​
+
+​Role​​: This radio takes the MAVLink data from this​​computer and physically turns​
+ ​it into radio waves.​
+
+​4.)​High-Bandwidth Data Link / Wi-Fi Adapter :​
+
+​A secondary radio used for heavy data (video or Swarm/FANET mesh​
+ ​networking).​
+
+​Role :​​If the drones are forming a Wi-Fi swarm or​​sending live video (using​
+ ​ROS 2 or WebRTC), they use these modules. They operate on 2.4GHz or​
+  ​5.8GHz to allow massive data transfer, but sacrifice physical range.​
+
+
+
+
+​At Base station : 1)​​The GCS Host Computer, 2) Ground​​Telemetry​
+ ​Radio (The Receiver), 3) Antenna Tracker System.​
+
+​1) The GCS Host Computer :​​A ruggedized laptop, tablet,​​or military​
+ ​command terminal.​
+
+​Role :​​It unpacks the MAVLink data, displays the drone​​on a map, and​
+ ​allows the pilot to click on the screen to send automated waypoints back​
+  ​up to the drone.​
+
+​2) Ground Telemetry Radio (The Receiver) :​​The exact​​paired matching​
+ ​radio to the one on the drone, plugged into the laptop via USB.​
+      ​Role :​​It catches the physical radio waves from the sky. It passes the raw​
+       ​RSSI data and the MAVLink packet through the USB cord to the GCS Host​
+        ​Computer.​
+
+      ​3) Antenna Tracker System :​​A motorized tripod with​​large, highly​
+       ​directional antennas (like Patch or Yagi antennas).​
+
+      ​Role :​​Omni-directional antennas (like standard Wi-Fi​​sticks) lose signal​
+       ​quickly. A Base Station uses an antenna tracker that reads the incoming​
+        ​GPS MAVLink data and physically rotates a high-gain antenna to​
+         ​constantly point directly at the drone, ensuring a flawless, high-RSSI​
+          ​physical connection.​
+
+
+​Phase 1: Registration (Device Provisioning)​
+​It is the process of adding the drone's unique hardware identifiers or​
+ ​cryptographic keys to the Base Station's secure database (the "Whitelist").​
+
+​1. Factory "Binding" (Proprietary RF)​
+
+   ​●​ ​How it works:​​When you buy a commercial drone like​​a DJI, the remote​
+         ​controller (Base Station) and the drone are registered to each other at the​
+          ​factory. The manufacturer hardcodes the unique Serial Numbers and symmetric​
+           ​encryption keys into both devices.​
+    ​●​ ​The Result:​​Out of the box, the controller's database​​already has the drone​
+            ​registered.​
+
+
+​2. IT Admin Whitelisting (Wi-Fi/IP Networks)​
+
+   ​●​ ​How it works:​​If you are building a custom drone swarm​​connecting to a central​
+         ​router, the network administrator manually types the drone's​​MAC Address​​(the​
+          ​physical address of its Wi-Fi card) into the router's configuration settings.​
+    ​●​ ​The Result:​​The router creates a rule:​​"​Only allow​​devices with these specific​
+           ​MAC addresses to attempt a connection.​"​
+​3. PKI Certificate Enrollment (Cloud/Enterprise)​
+
+   ​●​ ​How it works:​​For high-end enterprise or military​​drones, an administrator plugs​
+          ​a USB cable into the drone and injects an​​X.509 Digital​​Certificate​​(a​
+           ​cryptographic ID card) generated by a central Certificate Authority (CA).​
+    ​●​ ​The Result:​​The cloud server's database logs the serial​​number of the certificate.​
+     ​●​ ​X.509 Digital Certificate​
+
+
+​Phase 2: Authentication (The Real-Time Handshake)​
+​Authentication happens in real-time, the exact millisecond the drone powers on in​
+ ​the field and tries to connect to the Base Station​.​
+
+   ​1.​ ​The Request:​​The drone sends a message saying: "Hello,​​I am Drone MAC​
+           ​Address 00:1A:2B... I would like to connect."​
+    ​2.​ ​The Registration Check:​​The Base Station looks at​​its database. "Are you on​
+            ​the registered VIP list? Yes, I see your MAC address."​
+     ​3.​ ​The Authentication Challenge:​​The Base Station says:​​"Prove it. Encrypt this​
+             ​random number using the password/certificate you were given during​
+              ​registration."​
+
+       ​Hash /digest?​
+
+   ​4.​ ​The Verification:​​The drone encrypts it and sends​​it back. The Base Station​
+         ​verifies the math. If it matches, the drone is authenticated and allowed onto the​
+          ​network.​
+
+
+
+
+   ​2.​ ​Possible protocols :​
+
+       ​Main focus : security and vulnerability , because msg exchange is not a big deal.​
+
+       ​2.1 Existing : top 5 industry level :​
+
+
+       ​( 1. MAVLink, 2. MQTT, 4. WebRTC )​
+
+               ​2.1.1: MAVLink : security and vulnerability​
+
+       ​Authentication done through signature:​​https://mavlink.io/en/guide/message_signing.html​
+       ​Signature :​
+
+       ​Vulnerabilities:​
+
+           ​1.​ ​Lack of Encryption​
+            ​2.​ ​Eavesdropping : an unauthorized listening and interception of​​communication​
+                   ​between two parties. Attacker does​​not​​modify the​​data​
+             ​3.​ ​Command injection and spoofing :​
+
+               ​Spoofing : Spoofing is impersonating a trusted entity to deceive another device.​
+
+           ​4.​ ​SYN flood attacks: If MAVLink is transmitted over TCP, an attacker can initiate a​
+                  ​SYN flood attack, where they send a large number of half-open connection​
+                   ​requests to the server. This exhausts system resources, preventing legitimate​
+                    ​MAVLink commands from being processed, leading to loss of UAV control.​
+            ​5.​ ​UDP flooding : Since UDP does not require a handshake, an attacker can flood​
+                     ​the UAV or GCS with excessive MAVLink messages. This overloads the system,​
+                      ​causing packet loss, delayed responses, or complete communication failure,​
+                       ​potentially grounding the UAV​
+
+               ​Reference :​​https://www.mecs-press.org/ijwmt/ijwmt-v15-n6/IJWMT-V15-N6-2.pdf​
+
+​2.1.2. enhancedMAVlink :​​https://ieeexplore.ieee.org/abstract/document/11059475#citations​
+
+​2.1 our new proposed​
+
+               ​eg1 :​​https://ieeexplore.ieee.org/abstract/document/11182552​
+
+               ​Eg2 :​​https://www.mdpi.com/1424-8220/25/4/1194​
+​Algorithms used :​
+
+   ​1)​ ​eMAVLink implements mutual authentication using Elliptic​
+         ​Curve Digital Signature Algorithm (ECDSA) :​
+
+​The​​Elliptic Curve Digital Signature Algorithm (ECDSA)​​is a method​
+ ​used to create and verify digital signatures using elliptic curve cryptography.​
+  ​Its purpose is not to encrypt data; it proves two things:​
+
+   ​1.​ ​The message really came from the owner of a private key​
+          ​(authentication).​
+    ​2.​ ​The message was not changed (integrity).​
+
+​ECDSA is used in many systems, including Bitcoin, TLS/HTTPS certificates,​
+ ​mobile devices, and secure authentication systems.​
+
+​2) eMAVLink uses ChaCha20, ChaCha20-Poly1305, and AES-GCM​
+ ​encryption algorithms :​
+
+​=> ChaCha20 is a​​stream cipher​
+
+​Purpose:​
+
+   ​●​ ​Encrypts data.​
+    ​●​ ​Converts plaintext into ciphertext using a secret key.​
+
+​ChaCha20 provides confidentiality only.​
+
+​=> ChaCha20-Poly1305​
+
+​ChaCha20-Poly1305 combines:​
+
+   ​●​ ​ChaCha20 → encryption​
+    ​●​ ​Poly1305 → message authentication​
+
+​This combination is called an Authenticated Encryption with Associated Data​
+ ​(AEAD) cipher.​
+​Thus, ChaCha20-Poly1305 provides:​
+
+   ​●​ ​Confidentiality (encryption)​
+    ​●​ ​Integrity (detects modifications)​
+     ​●​ ​Authentication (verifies authenticity)​
+
+​2.1.2 :​​MQTT​
+
+​MQTT is the most commonly used messaging protocol for the Internet of Things (IoT).​
+ ​MQTT stands for​​MQ Telemetry Transport​.​
+
+​MQTT is used for messaging and data exchange between IoT and industrial IoT (IIoT)​
+ ​devices, such as embedded devices, sensors, industrial PLCs, etc. The​​sender​
+  ​(Publisher)​​and the​​receiver (Subscriber)​​communicate​​via Topics and are decoupled​
+   ​from each other. The connection between them is handled by the​​MQTT broker​. The​
+    ​MQTT broker​​filters all incoming messages and distributes​​them correctly to the​
+     ​Subscribers​.​
+
+​2.1.2 : STANAG 4586      👍​
+​STANAG 4586 is a message based standard that was originally developed to meet the​
+ ​requirements of long endurance UAV’s . This standard includes messages that are​
+  ​specifically written to support communication with a UAV’s payload.​
+
+​Since payload is not incorporated into the certification process, these messages may be​
+ ​eliminated or modified. Fortunately, few messages incorporate both control and payload​
+  ​aspects.​
+
+​STANAGs are predominantly military standards, and even though they have been​
+ ​promoted for civil applications, their requirements are heavily demanding in terms of​
+  ​compliance.​
+
+   ​●​ ​U.S. Army One System Ground Control Station (OSGCS)​​– Uses STANAG​
+        ​4586 to control multiple UAV platforms through one common ground station.​
+
+       ​E.g. MQ-9 Reaper(Used by the U.S. Air Force and allied nations for ISR and​
+        ​strike missions)​
+   ​●​ ​NATO coalition UAV operations​​– Used to allow allied nations to share UAV​
+        ​control, telemetry, and payload information through interoperable systems.​
+
+​There is no documentation , information and implementation plan available for this protocol​
+ ​because this protocol used by open-source data or code available to actually implement​
+  ​STANAG 4586 in your OMNeT++ system.​
+
+​Used by the military specifically to fly massive combat UAVs like the​​MQ-9 Reaper​​and​​RQ-4​
+ ​Global Hawk​.​
+
+​2.1.2​​CoAP (Constrained Application Protocol):​
+
+​CoAP follows a RESTful architecture, treating networked objects as​
+ ​resources, each identified by a unique Universal Resource Identifier (URI).​
+  ​Designed to operate over low-power networks, CoAP excels at minimizing​
+   ​message overhead and reducing the need for fragmentation during​
+    ​transmission.​
+
+​CoAP is compared a lot to HTTP due to their similarities. such as HTTP,​
+
+​CoAP operates on a client-server model, allowing clients to interact with​
+ ​resources using methods such as GET, POST, PUT, and DELETE [14].​
+  ​However, unlike HTTP, which relies on TCP, CoAP is built to operate over​
+   ​UDP by default, offering lower overhead and making it more suitable for​
+    ​constrained networks because UDP allows for faster transmission of​
+     ​data with reduced latency.​
+
+​Vulnerability :​
+
+​1.Selective Blocking Attack :​​The selective blocking​​attack involves a​
+ ​man-in-the-middle attacker who can block the delivery of specifically chosen​
+  ​requests or responses while allowing others to pass through.​
+
+​2. Request Delay Attack​​: The request delay attack​​enables a​
+ ​man-in-the-middle attacker to not just block packets but also introduce delays​
+  ​in the delivery of specific packets, whether requests or responses.​
+
+​Another critical vulnerability in CoAP is path traversal, where certain​
+ ​implementations improperly parse or ignore URI components such as double​
+​dots (“..”). This vulnerability allows an attacker to exploit the URI parsing rules,​
+ ​potentially breaking out of the CoAP root and accessing or manipulating​
+  ​unintended files on the network server via path traversal.​
+
+
+
+​Reference :​
+ ​https://www.authorea.com/doi/pdf/10.22541/au.173639437.79051461/v1?dow​
+  ​nload=true&redirectToLatest=false​
+
+​Major possible future contributions ( publishable ):​
+
+​-> To design derived version of MAVlink lightweight protocol with extended authentication and​
+ ​security .​
+
+​->Comparative performance study of MQTT and MAVlink​
+
+​-> Eg2 :​​https://www.mdpi.com/1424-8220/25/4/1194​
+​Note on My Queries :​
+
+​Query : here cited by 1 ,means one subsequent work done on its optimaization?​
+ ​chatGPT answer :​
+
+​Not necessarily.​​"Cited by 1"​​simply means:​
+
+      ​One other research paper has referenced this paper.​
+
+​It does​​not automatically mean​​that the other paper​​improved or optimized the original work.​
+
+​The citing paper could have done several things:​
+
+​1. Used the paper's method​
+
+      ​"We use the algorithm proposed by the previous work."​
+
+​2. Compared against it​
+
+      ​"Our method performs better than the method in [1]."​
+
+​3. Extended or optimized it​
+
+      ​"We improve the approach proposed by the previous authors."​
+
+​4. Mentioned it in related work​
+
+      ​"Several studies, including [1], have investigated UAV communications."​
+
+​5. Criticized or analyzed it​
+
+      ​"The previous approach has certain limitations."​
+
+​**what is​ ​Replay Attacks​​: ( what​​puneet​​mentioned​​about )​
+ ​-> In a UAV (Unmanned Aerial Vehicle) system, a​​replay​​attack​​happens when an​
+​attacker captures legitimate communication between components and later retransmits​
+ ​that old data to trick the system into accepting it as new​
+
+​**Incase of UAV , what is lightweight protocol ?​
+
+​In the context of UAVs, a​​lightweight protocol​​is​​a communication method​
+ ​designed to use the absolute minimum amount of bandwidth, battery, and​
+  ​processing power possible. Drones rely on weak, noisy radio links, so they cannot​
+   ​afford to send large, complex files.​
+
+​**What is BVLOS in the context of UAVs?​
+
+​In the specific case of UAVs (Unmanned Aerial Vehicles), BVLOS (Beyond Visual Line of Sight)​
+ ​completely changes how the drone is built, how it communicates, and how it is secured.​
+
+​If your mentor asks how BVLOS affects UAV communication protocols, here is exactly what​
+ ​happens to the drone:​
+
+​1.​​The Communication Link Changes Completely​
+
+       ​●​ ​Standard UAV (VLOS)​: Uses direct radio waves​​(like​​Wi-Fi or 900MHz RF)​. It​
+             ​uses​​MAVLink​​because the pilot and the drone are close​​to each other.​
+        ​●​ ​BVLOS UAV​: The drone flies too far for radio waves.​​It must have a​​SIM card​
+              ​installed​​to connect to​​4G/5G Cell Towers​​or an​​antenna​​for Satellites​
+               ​(SatCom).​​It switches to cloud protocols like​​MQTT​​to send data over the internet​
+                ​to a centralized Unmanned Traffic Management (UTM) system​.​
+
+​**What is meant by UAV Swarm :​
+
+​A UAV swarm is a coordinated group of unmanned aerial vehicles (UAVs) that operate​
+​together as a single, adaptive system, often autonomously, to achieve a shared mission​
+​objective.​
+​1.​
+
+​Gyroscopes :​​A gyroscope is a device that measures​​or maintains​​orientation​​and​
+ ​angular​​motion​​(rotation). It​​tells a system how fast​​and in which direction it is​
+  ​rotating around one or more axes.​
+​2.​
+
+​An​​accelerometer​​is a sensor that measures acceleration,​​which is the rate of change​
+ ​of velocity. It detects movement along one or more axes and can also sense the effect​
+  ​of gravity.​
+
+​3.​
+
+​A​​microcontroller​​(MCU) is a small​​integrated​​circuit​​that contains a​​processor​,​
+ ​memory​, and​​input/output peripherals​​on a single chip,​​designed to control specific​
+  ​tasks in embedded systems.​
+
+​4.​
+
+​Query :​
+ ​hello gpt , Yeh mera project hai : mavelink protocol ko use karke UAVs and base station​
+  ​ke bich ka communication( telemetry data ) ko summarize karna hai aur dashboard par​
+   ​dikhana hai , aur highlight karna hai agar koi unusual behaviour ya pattern dikha to...​
+    ​Is simulation ko me omnet++ tool ko use karke bana raha hu.​
+        ​so please tell me can i make thi simulation using omnetpp tool?​
+     ​i have already installed omnetpp on my system but​
+      ​I don't know from where to start this task at this stage​
+
+​Ans by gpt :​
+
+​Research contribution​
+​Your work can become:​
+
+       ​"An OMNeT++-based simulation framework for MAVLink telemetry analysis and​
+        ​anomaly detection in UAV networks."​
+
+​This is actually a publishable topic.​
+​What should you do tomorrow?​
+​Step 1:​
+
+​Create:​
+
+​UAV1 ---> GCS​
+
+​and send:​
+
+​Battery = 95%​
+ ​Altitude = 100m​
+
+​every second.​
+
+​Nothing else.​
+
+​Once that works, we move to:​
+
+    ​●​       ​multiple UAVs​
+     ​●​       ​MAVLink packets​
+      ​●​       ​logging​
+       ​●​       ​dashboard​
+        ​●​       ​anomaly detection​
+
+​At this stage,​​your biggest mistake would be trying​​to build the entire project at once.​
+ ​Build it layer by layer.​
+​End to end plan by claud​
+
+​End-to-End Project Plan (Corrected):​
+ ​Real-Time UAV Telemetry Monitoring​
+  ​Using MAVLink and OMNeT++​
+​1. Final Project Scope​
+​Objective​
+
+​Develop a realistic UAV communication simulation where multiple UAVs communicate with a​
+ ​Ground Control Station using the​​real MAVLink protocol​.​​The received telemetry is processed,​
+  ​analyzed in real time, and displayed on a dashboard. The system should also detect abnormal​
+   ​flight behavior using a rule-based detection engine.​
+
+​Overall System Flow​
+​Simulated UAVs​
+           ​│​
+            ​│ (Real MAVLink Messages)​
+             ​▼​
+ ​OMNeT++ Network Simulation​
+              ​│​
+               ​▼​
+  ​Ground Control Station​
+                ​│​
+                 ​▼​
+   ​Telemetry Parser​
+                  ​│​
+                   ​▼​
+    ​Rule-Based Anomaly Detector​
+                    ​│​
+                     ​▼​
+     ​Real-Time Dashboard​
+                      ​│​
+                       ​▼​
+      ​Alerts & Notifications​
+​Required Telemetry Parameters​
+
+   ​●​           ​Latitude​
+    ​●​           ​Longitude​
+     ​●​           ​Altitude​
+      ​●​           ​Speed​
+       ​●​           ​Heading / Direction​
+        ​●​           ​Battery Percentage​
+         ​●​           ​Health / System Status​
+          ​●​           ​Heartbeat​
+           ​●​           ​GPS Fix Type & Satellite Count (added — needed to distinguish bad-fix GPS jumps from​
+                          ​genuine anomalies)​
+
+​MAVLink Messages to Use​
+
+​Final message set:​
+
+   ​●​ ​
+       HEARTBEAT​
+   ​●​ ​
+       SYS_STATUS​
+   ​●​ ​
+       GLOBAL_POSITION_INT​
+   ​●​ ​
+       VFR_HUD​
+   ​●​ ​
+       GPS_RAW_INT​​(kept in — provides fix type / satellite​​count, used later for GPS anomaly​
+       ​classification in Phase B)​
+
+
+
+
+​2. Responsibilities of Each Component​
+​OMNeT++​
+
+​Simulates the communication network. Responsible for:​
+
+   ​●​           ​Simulating UAV nodes​
+    ​●​           ​Simulating the Ground Control Station​
+     ​●​           ​Message transmission​
+      ​●​           ​Packet delay​
+       ​●​           ​Packet loss​
+        ​●​           ​Multiple UAV communication​
+         ​●​           ​Wireless communication behavior​
+
+​MAVLink​
+
+​Provides the real telemetry message format. Responsible for:​
+   ​●​        ​Defining telemetry packets​
+    ​●​        ​Message IDs​
+     ​●​        ​Serialization​
+      ​●​        ​Deserialization​
+       ​●​        ​Standard UAV communication protocol​
+
+​Integration note:​​MAVLink's C library is built around​​a serial/UDP byte-stream model, while​
+ ​OMNeT++ uses C++ message-passing between modules. The practical approach is to generate​
+  ​real MAVLink-serialized bytes inside a UAV module, wrap those bytes as the payload of an​
+   ​OMNeT++ message class, transmit it through the simulated network, and deserialize the raw​
+    ​bytes back into MAVLink structures on receipt at the Ground Station.​​This​
+     ​wrapping/unwrapping step is the highest-risk part of the whole project and should be​
+      ​treated as its own milestone, not folded into general "setup.​"​
+
+​Ground Control Station​
+
+​Receives all MAVLink packets. Responsible for:​
+
+   ​●​        ​Receive telemetry​
+    ​●​        ​Parse MAVLink packets​
+     ​●​        ​Extract useful parameters​
+      ​●​        ​Store telemetry​
+       ​●​        ​Forward telemetry to:​
+                      ​○​ ​Dashboard​
+                       ​○​ ​Detection Engine​
+
+​Detection Engine​
+
+​Identifies abnormal flight behavior using fixed, predefined thresholds (not invented ad hoc​
+ ​during Phase E). Detects:​
+
+   ​●​        ​Sudden speed jumps​
+    ​●​        ​Impossible altitude gain/loss​
+     ​●​        ​Impossible heading changes​
+      ​●​        ​GPS jumps (cross-checked against GPS fix type/satellite count where possible)​
+       ​●​        ​Missing heartbeat (timeout-based, see Section 6)​
+        ​●​        ​Low battery​
+
+​Dashboard​
+
+​Displays telemetry in real time. Should include:​
+
+   ​●​ ​Live telemetry values​
+    ​●​ ​Battery graph​
+     ​●​ ​Speed graph​
+    ​●​ ​Altitude graph​
+     ​●​ ​UAV Status Cards (with explicit state machine — see Section 6)​
+      ​●​ ​Active Alerts​
+
+
+
+
+​3. Recommended Implementation Strategy​
+​Do​​NOT​​attempt to implement the entire MAVLink ecosystem.​
+
+    ​1.​ ​Integrate the real MAVLink C library.​
+     ​2.​ ​Create UAV modules inside OMNeT++.​
+      ​3.​ ​Generate and serialize MAVLink packets.​
+       ​4.​ ​Wrap serialized bytes in an OMNeT++ message and send through the network.​
+        ​5.​ ​Receive and deserialize packets at the Ground Station.​
+         ​6.​ ​Prove storage and parsing correctness with a single UAV before scaling up.​
+          ​7.​ ​Store telemetry in CSV or JSON.​
+           ​8.​ ​Expand to multiple UAVs.​
+            ​9.​ ​Read telemetry using a Python dashboard.​
+             ​10.​​Define anomaly thresholds in a config file.​
+              ​11.​​Run the anomaly detection engine against stored/streamed telemetry.​
+
+​This sequencing avoids debugging concurrency (multiple UAVs) and storage correctness at the​
+ ​same time.​
+
+​4. System Architecture​
+​+-----------+     +------------------+              +----------------------+​
+ ​| UAV 1 | ----> |                      | ----> |                    |​
+  ​| UAV 2 | ----> | OMNeT++ Network | ----> | Ground Control Station|​
+   ​| UAV 3 | ----> |                    | ----> | MAVLink Parser              |​
+    ​+-----------+ +------------------+              +----------------------+​
+                                               ​|​
+                                                ​▼​
+                              ​+-----------------------------+​
+                               ​| Rule-Based Detection Engine |​
+                                ​| (thresholds from config) |​
+                                 ​+-----------------------------+​
+                                                 ​|​
+                                                  ​▼​
+                                  ​+-----------------------------+​
+                                   ​| Dashboard & Alert System |​
+                               ​+-----------------------------+​
+
+​5. Development Phases​
+​Phase A — MAVLink Integration (highest risk; budget extra time)​
+
+    ​●​        ​Add MAVLink C headers to the OMNeT++ project.​
+     ​●​        ​Create one UAV module.​
+      ​●​        ​Generate one real MAVLink packet (​HEARTBEAT​
+                                                              ).​
+       ​●​        ​Wrap it in an OMNeT++ message payload.​
+        ​●​        ​Send it to the Ground Station.​
+         ​●​        ​Unwrap and successfully parse it.​
+
+​Phase B — Telemetry Expansion​
+
+​Add support for, still with a single UAV:​
+
+    ​●​                                                   GPS_RAW_INT​
+               ​GPS (with fix type / satellite count from​​          )​
+     ​●​        ​Altitude​
+      ​●​        ​Speed​
+       ​●​        ​Battery​
+        ​●​        ​Heading​
+         ​●​        ​Health​
+
+​Phase C — Single-UAV Storage Validation​
+
+    ​●​ ​Store telemetry continuously in CSV or JSON for the one UAV.​
+     ​●​ ​Verify no dropped rows, correct ordering, correct timestamps.​
+      ​●​ ​Only proceed to multi-UAV once this is proven reliable.​
+
+​Phase D — Multi-UAV Expansion​
+
+    ​●​ ​Scale to UAV 1, UAV 2, UAV 3, each with a different route, speed, and battery profile.​
+     ​●​ ​Re-verify storage integrity under concurrent writes.​
+
+​Phase E — Dashboard​
+
+​Use​​Streamlit​​(recommended) or​​Plotly Dash​.​
+
+    ​●​ ​Live telemetry table​
+     ​●​ ​Battery graph​
+      ​●​ ​Speed graph​
+    ​●​       ​Altitude graph​
+     ​●​       ​UAV location map​
+      ​●​       ​Active alerts panel​
+       ​●​       ​UAV status cards reflecting the Normal / Degraded / Lost states (Section 6)​
+
+​Phase F — Detection Engine​
+
+    ​●​ ​Define all thresholds in a config file before writing detection logic.​
+     ​●​ ​Implement: speed jump, altitude jump, heading jump, GPS jump, heartbeat timeout,​
+          ​battery threshold.​
+
+​Phase G — Testing​
+
+​Test scenarios:​
+
+    ​●​       ​Normal flight​
+     ​●​       ​Low battery​
+      ​●​       ​Speed spike​
+       ​●​       ​GPS jump (with both good and bad GPS fix to confirm classification logic)​
+        ​●​       ​Lost heartbeat​
+
+​Phase H — Final Project​
+
+    ​●​       ​Clean code​
+     ​●​       ​Capture screenshots​
+      ​●​       ​Prepare report​
+       ​●​       ​Prepare demo​
+        ​●​       ​Final testing​
+
+​6. Rule-Based Anomaly Detection​
+​Speed Anomaly​
+
+​Example:​
+
+​15 → 16 → 14 → 90 m/s​
+
+​Define a maximum realistic per-tick speed delta in the config file; if exceeded, generate an alert.​
+
+​Altitude Anomaly​
+​Define a maximum realistic climb/descent rate (e.g., a small multi-rotor or fixed-wing UAV's​
+ ​physical limit) in the config file. If exceeded:​
+
+​Impossible altitude change detected​
+
+​Direction Anomaly​
+
+​Example:​
+
+​90°​
+ ​92°​
+  ​89°​
+   ​270°​
+
+
+​Define a maximum realistic heading change per tick in the config file (e.g., a sudden ~180°​
+ ​change within one second is abnormal for typical UAV turn rates).​
+
+​GPS Jump​
+
+​If the drone appears to move further than physically possible within one telemetry tick,​
+              GPS_RAW_INT​​fix type and satellite count:​
+ ​cross-check​​
+
+      ​●​ ​Good fix + large jump → likely spoofing/anomaly →​​     GPS Jump Detected​
+       ​●​ ​Poor/no fix + large jump → likely bad fix, not a real jump → lower-severity or suppressed​
+            ​alert​
+
+​Battery Anomaly​
+
+​If battery suddenly drops or falls below the configured threshold:​
+
+​Low Battery Warning​
+
+​Heartbeat Timeout (defined precisely)​
+
+      ​●​      ​Expected​​     HEARTBEAT​​rate: 1 Hz (standard MAVLink convention).​
+       ​●​      ​Check interval: evaluate heartbeat recency every 1 second.​
+        ​●​      ​Timeout threshold:​​3–5 seconds​​without a heartbeat.​
+         ​●​      ​UAV status states:​
+                     ​○​ ​Normal​​— heartbeat received within the last ~2 seconds.​
+                      ​○​ ​Degraded​​— heartbeat missing for 2–5 seconds (early​​warning, shown distinctly​
+                            ​on dashboard).​
+                       ​○​ ​Lost​​— heartbeat missing beyond the 3–5 second threshold:​
+​Communication Lost​
+
+
+​This three-state model (rather than a single binary "lost/not lost") should be reflected directly in​
+ ​the UAV status card UI.​
+
+​7. Suggested Folder Structure​
+​project/​
+ ​│​
+  ​├── omnetpp_project/​
+   ​│ ├── src/​
+    ​│ ├── ned/​
+     ​│ ├── msg/​
+      ​│ └── mavlink/​
+       ​│​
+        ​├── dashboard/​
+         ​│ └── app.py​
+          ​│​
+           ​├── detector/​
+            ​│ ├── rules.py​
+             ​│ └── thresholds_config.json​
+              ​│​
+               ​├── data/​
+                ​│ ├── telemetry.csv​
+                 ​│ └── alerts.csv​
+                  ​│​
+                   ​└── docs/​
+                      ​├── diagrams/​
+                       ​└── report/​
+
+
+
+
+​8. 15-Day Execution Plan (Corrected)​
+​Days 1–3 (extended from 2 days)​
+
+    ​●​      ​Verify OMNeT++ installation.​
+     ​●​      ​Create the first project.​
+      ​●​      ​Integrate MAVLink headers.​
+       ​●​      ​Understand one MAVLink message.​
+    ​●​ ​Design the byte-wrapping approach (MAVLink bytes inside an OMNeT++ message​
+         ​payload).​
+​Days 4–5​
+​Create:​
+​One UAV​
+      ​↓​
+ ​Ground Station​
+
+    ​●​ ​Send HEARTBEAT (wrapped/serialized)​
+     ​●​ ​Receive HEARTBEAT​
+      ​●​ ​Unwrap and parse successfully​
+
+​Days 6–7​
+
+​Add GPS, Altitude, Speed, Battery, Heading for the single UAV. Store telemetry into CSV and​
+ ​validate correctness (Phase C).​
+
+​Day 8​
+
+​Expand to UAV 1, UAV 2, UAV 3 — different route, speed, battery per UAV. Re-validate storage​
+ ​under concurrency.​
+
+​Days 9–10​
+
+​Build Dashboard: live telemetry, battery/speed/altitude graphs, UAV status cards​
+ ​(Normal/Degraded/Lost).​
+
+​Days 11–12​
+
+​Develop Detection Engine: write​​  thresholds_config.json​​first, then implement speed,​
+ ​GPS, heading, altitude, battery, and heartbeat-timeout rules against it.​
+
+​Day 13​
+
+​Testing: normal flight, low battery, speed spike, GPS jump (good fix vs bad fix), lost heartbeat.​
+
+​Day 14​
+
+​Buffer day for integration bugs (commonly needed given Phase A risk) and additional testing.​
+​Day 15​
+
+​Final Project — clean code, screenshots, report, demo, final testing.​
+
+​9. Expected Demonstration​
+   ​1.​ ​UAVs start sending MAVLink telemetry.​
+    ​2.​ ​Ground Station receives and unwraps/parses messages.​
+     ​3.​ ​Dashboard updates live.​
+      ​4.​ ​One UAV suddenly changes speed.​
+       ​5.​ ​Alert appears immediately.​
+        ​6.​ ​Another UAV's heartbeat goes Degraded, then Lost.​
+         ​7.​ ​Dashboard reflects both states distinctly, then shows communication loss.​
+
+​10. What to Avoid​
+   ​●​       ​Deep Learning (for now)​
+    ​●​       ​Real UAV hardware​
+     ​●​       ​Full PX4 integration​
+      ​●​       ​Complete MAVLink implementation​
+       ​●​       ​STANAG 4586​
+
+​These can be added in future phases.​
+
+​11. Suggested Project Title​
+​Real-Time Simulation of MAVLink-Based UAV Telemetry Communication and Anomaly​
+ ​Detection Using OMNeT++​
+
+​12. Final Development Order​
+​Real MAVLink Packet Creation​
+        ​↓​
+ ​Byte-Wrapping for OMNeT++ Transmission​
+         ​↓​
+​OMNeT++ Network Transmission​
+              ​↓​
+ ​Ground Station Packet Parsing​
+               ​↓​
+  ​Single-UAV Telemetry Storage Validation​
+                ​↓​
+   ​Multi-UAV Expansion​
+                 ​↓​
+    ​Real-Time Dashboard​
+                  ​↓​
+     ​Threshold Config + Rule-Based Anomaly Detection​
+                   ​↓​
+      ​Final Demonstration​
+
+​Next Phase​
+​After completing this prototype, future work can include:​
+
+   ​●​         ​Deep Learning–based anomaly detection (LSTM, Autoencoder, Transformer)​
+    ​●​         ​PX4 SITL integration​
+     ​●​         ​ArduPilot integration​
+      ​●​         ​Real UAV hardware​
+       ​●​         ​Network performance analysis under congestion and packet loss​
+        ​●​         ​Support for additional MAVLink message types​
+         ​●​         ​Multi-base-station coordination​
+
+​Summary of Corrections Made​
+   ​1.​ ​Restored​​         GPS_RAW_INT​​to the active message set instead​​of dropping it, to support​
+             ​fix-type-based GPS anomaly classification.​
+    ​2.​ ​Extended Phase A (MAVLink–OMNeT++ integration) from 2 to 3 days and flagged it as​
+              ​the highest-risk part of the project.​
+     ​3.​ ​Made the MAVLink-to-OMNeT++ byte-wrapping approach explicit as its own step, since​
+               ​it was previously implied but not spelled out.​
+      ​4.​ ​Reordered phases so single-UAV storage is validated before multi-UAV expansion,​
+                ​matching the day-by-day plan.​
+       ​5.​ ​Replaced vague anomaly thresholds with a config-file-first approach, with definitions​
+                 ​written before Phase F/Days 11-12 rather than invented during them.​
+    ​6.​ ​Defined the heartbeat timeout precisely: 1 Hz expected rate, 1-second check interval,​
+           ​3–5 second timeout, and a three-state (Normal/Degraded/Lost) status model instead of a​
+            ​binary one.​
+     ​7.​ ​Added a buffer day (Day 14) given the added integration risk in Phase A.​
+
+​Note to make changes later​
+                          package uavnet;​​simplification​​from my last message — let's drop it to​
+ ​1.​Also, confirming the​​
+                                                   .ned​​file:​
+​reduce moving parts for this first build. Updated​​
+
+
+omnetpp_project/ned/UavGcsNetwork.ned​
+
+Query :​
+See udp packets also contains info like header , payload..... mavelink​
+​
+packet also similar , then how they used differently in different​
+​
+layers ?​
+
+Ans :​
+​Existing Methods for detection​
+​Paper 1 :​
+https://www.mdpi.com/2076-3417/16/7/3339​
+
+https://ieeexplore.ieee.org/abstract/document/11571676​
+
+Dataset :​​The UAV-NIDD - test dataset for zero shot​​detection​
+​
+​Zero-shot attack detection in UAV networks​
+ ​using foundation model​
+​https://www.sciencedirect.com/science/article/pii/S1110016825012463​
+
+​Commands to run the simulation                                                       👍​
+​give me command to run this simulation on omnet++ gui​
+​Here's the command to launch your simulation in the OMNeT++ GUI (Qtenv)​:​
+​Bash​
+cd ~/Desktop/internship_cdot/uav-telemetry-project/project/omnetpp_project​
+​
+./out/xcrun_clang-release/uav_sim -u Qtenv -n network​
+
+​Once the window opens:​
+    ​1.​ ​You'll see the network diagram with​​     ,​​
+                                              uav[0]​       ,​​
+                                                      uav[1]​       , and​​
+                                                              uav[2]​        .​
+                                                                          gcs​
+    ​2.​ ​Click the Run button (▶) or press F5 to start the simulation — you'll see animated packets​
+         ​moving between UAVs and the GCS in real time.​
+    ​3.​ ​Use the speed slider to control playback pace (the default 1-second send interval means​
+         ​packets fly fast at full speed — you may want to slow it down to actually watch individual​
+         ​transmissions).​
+    ​4.​ ​Click on any module (e.g.,​​     ) to inspect its​​live internal state.​
+                                     uav[0]​
+    ​5.​ ​Watch for the fault windows if you let it run to completion — visually distinguishable​
+         ​moments around t=10s, 15s, 20s, 25s.​
+​If the window doesn't appear or you get a Qt-related error, let me know the exact message and we'll​
+​troubleshoot from there.​
+​now give for cli and streamlit as you gave before​
+​Here's the full sequence again, in order:​
+​1. Run the simulation (CLI/headless mode):​
+​Bash​
+cd ~/Desktop/internship_cdot/uav-telemetry-project/project/omnetpp_project​
+​
+./out/xcrun_clang-release/uav_sim -u Cmdenv -n network​
+​
+​2. Run the detection engine:​
+​bash​
+python3​
+​
+~/Desktop/internship_cdot/uav-telemetry-project/project/detector/rules.py​
+​
+​3. Launch the Streamlit dashboard:​
+​bash​
+cd ~/Desktop/internship_cdot/uav-telemetry-project/project​
+​
+streamlit run dashboard/app.py​
+​
+​Steps 1 and 2 can run one after another in the same terminal. Step 3 is a long-running server, so if​
+​you want to rerun the simulation later while the dashboard stays open, use a second terminal tab for​
+​that.​
+​Command to run the simulation​
+     ​a-CLI​
+      ​cd ~/Desktop/internship_cdot/uav-telemetry-project/project/omnetpp_project​
+       ​./out/xcrun_clang-release/uav_sim -u Cmdenv -n network​
+
+          ​b - onmet++ gui​
+           ​cd ~/Desktop/internship_cdot/uav-telemetry-project/project/omnetpp_project​
+            ​./out/xcrun_clang-release/uav_sim -u Qtenv -n network​
+
+​Command to run the detection engine​
+ ​python3 ~/Desktop/internship_cdot/uav-telemetry-project/project/detector/​rules.py​
+
+​Command to run streamlit ui​
+ ​cd ~/Desktop/internship_cdot/uav-telemetry-project/project​
+​streamlit run dashboard/app.py​
+
+---
+
+TITLE: Autonomous Intelligent Engineer 
+CATEGORY: Project work 
+
+
+github link :https://github.com/pwnFirstGit/Autonomous-Intelligent-Engineer
+
+AI agent that automatically fixes GitHub issues and opens pull requests.
+
+🧠 Tech Stack
+FastAPI • Streamlit • RAG • LLM Agents • Docker • GitHub API
+
+🔥 Demo
+Input: GitHub Issue
+Output: Auto-generated fix + Draft PR
+
+✨ Key Features
+🔍 Intelligent code retrieval using RAG
+🤖 Autonomous agent loop (plan → edit → validate)
+🔧 Automatic bug fixing from GitHub issues
+🔁 Draft PR generation with commits
+⚡ Supports multiple LLM providers
+💡 Why This Project?
+Modern software development is moving towards AI-assisted workflows. This project demonstrates how LLM agents can:
+
+Understand large codebases
+Fix real-world issues
+Integrate with developer tools like GitHub
+What It Does
+The live GitHub flow looks like this:
+
+A developer opens a GitHub issue.
+GitHub sends an issues webhook to AIDE.
+AIDE clones the repository locally.
+AIDE parses the repository and builds a retrieval index.
+AIDE finds relevant files and creates a repair plan.
+AIDE edits the likely file(s), validates syntax, and runs tests when present.
+AIDE creates a branch, pushes the fix, and opens a draft PR.
+AIDE comments back on the issue with the result.
+You can also run AIDE manually from the Streamlit UI without GitHub webhooks.
+
+Project Structure
+api/                    FastAPI app and GitHub webhook entrypoint
+backend/agents/         Planner, retriever, fixer, critic, orchestration
+backend/rag/            Parser, retriever, vector store
+backend/services/       LLM, git/GitHub, execution helpers
+frontend/               Streamlit UI
+scripts/                Manual test and exploration scripts
+tests/                  Automated tests for the live autonomous flow
+repos/                  Cloned target repositories and job workspaces
+Requirements
+Before running the project, make sure you have:
+
+Python 3.10+ recommended
+Git installed and available in PATH
+a GitHub token with repository write access
+an LLM provider configured
+optionally Docker Desktop if you want to run with containers
+If you want to use the default local LLM mode, also install:
+
+Ollama
+Installation
+1. Clone the repository
+git clone <your-repo-url>
+cd Autonomous-AI-Engineer
+2. Create and activate a virtual environment
+Windows PowerShell:
+
+python -m venv .newvenv
+.\.newvenv\Scripts\Activate.ps1
+macOS/Linux:
+
+python -m venv .newvenv
+source .newvenv/bin/activate
+3. Install Python dependencies
+pip install -r requirements.txt
+pip install ollama  # If you want to use Ollama as your LLM provider
+Environment Variables
+Create a root .env file in the project directory. This file stores private configuration such as your GitHub token, webhook secret, and LLM settings.
+
+GITHUB_TOKEN=your_github_token
+GITHUB_WEBHOOK_SECRET=your_random_webhook_secret
+
+LLM_PROVIDER=Your chosen provider, e.g. ollama, gemini, openai, etc.
+LLM_MODEL=Your chosen model name for that provider, e.g. qwen2.5-coder:7b
+LLM_API_KEY=your_llm_api_key (If you are using a provider that requires an API key, e.g. OpenAI)
+What each value means
+GITHUB_TOKEN: a GitHub access token AIDE uses to clone repositories, comment on issues, push fix branches, and open pull requests.
+GITHUB_WEBHOOK_SECRET: a random secret string shared between GitHub and AIDE so AIDE can verify webhook requests are really from GitHub.
+LLM_PROVIDER: which model provider to use. The default is ollama.
+LLM_MODEL: the model name for the selected provider.
+LLM_API_KEY: the API key for the selected provider (if required).
+Supported LLM providers
+The project supports:
+
+ollama
+gemini
+groq
+anthropic
+openai
+grok
+How to create a GitHub token
+Use a fine-grained personal access token.
+
+Open GitHub in your browser.
+Click your profile picture in the top-right.
+Go to Settings.
+In the left sidebar, open Developer settings.
+Open Personal access tokens.
+Select Fine-grained tokens.
+Click Generate new token.
+Give it a clear name, for example AIDE Local Bot.
+Choose an expiration date.
+Under Resource owner, select the account or organization that owns the repository.
+Under Repository access, choose either:
+Only select repositories and select the repo AIDE should work on
+All repositories if you want AIDE to work across all repos you own
+Under Repository permissions, add:
+Contents -> Read and write
+Issues -> Read and write
+Pull requests -> Read and write
+Generate the token.
+Copy the token immediately. GitHub will not show it again.
+Paste it into .env:
+GITHUB_TOKEN=github_pat_your_real_token_here
+How to create a webhook secret
+The webhook secret is not given by GitHub. You create it yourself.
+
+Generate a strong random value with Python: Example output:
+
+7f3c91b2a8e44f2fa1c5d9e6a0b7c124b2e1a9f0d8c7b6a5e4d3c2b1a0f9e8d7
+Put that value in .env:
+
+GITHUB_WEBHOOK_SECRET=7f3c91b2a8e44f2fa1c5d9e6a0b7c124b2e1a9f0d8c7b6a5e4d3c2b1a0f9e8d7
+Later, when you create the GitHub webhook, paste the exact same value into the webhook Secret field.
+
+How To Run Autonomous AI Engineer
+AIDE can run in two ways. The recommended path is Docker because it keeps the backend and frontend setup reproducible. If you prefer direct Python development, use the non-Docker path.
+
+Option 1: run with Docker Compose
+Option 2: run without Docker, directly with Python
+Both options support the same product workflows:
+
+Manual fixing without PR: AIDE analyzes and fixes code from the Streamlit UI, then you review the local job output yourself.
+Manual fixing with draft PR: AIDE analyzes and fixes code from the Streamlit UI, then pushes a branch and opens a draft PR.
+GitHub webhook automation: AIDE reacts automatically when a new GitHub issue is opened, fixes the code, and opens a draft PR.
+Option 1: Run With Docker
+Use this path if you want the easiest repeatable setup. Docker Compose starts both services:
+
+FastAPI backend on http://localhost:8000
+Streamlit frontend on http://localhost:18601
+Ollama is expected to run on your host machine, not inside Docker. If you use a different LLM provider such as OpenAI, Groq, Gemini, Anthropic, or Grok, you can skip the Ollama step and configure that provider in .env instead.
+
+1. Start Ollama on the host
+Skip this step if you are not using LLM_PROVIDER=ollama.
+
+ollama serve
+If the model is not installed yet:
+
+ollama pull qwen2.5-coder:7b
+2. Build and start Autonomous AI Engineer
+From the project root:
+
+docker compose build
+docker compose up
+Open the services:
+
+API health check: http://localhost:8000/api/status
+Streamlit UI: http://localhost:18601
+The frontend container still runs Streamlit on port 8501 internally, but Docker exposes it on host port 18601 to avoid conflicts with locally running Streamlit apps or Windows-reserved ports.
+
+3. Manual fixing without PR in Docker
+Use this when you want Autonomous AI Engineer to fix code locally but you do not want it to push a branch or open a PR.
+
+Open http://localhost:18601.
+Paste the GitHub repository URL.
+Describe the issue clearly.
+Leave Open a draft Pull Request if the fix succeeds unchecked.
+Click Run AIDE.
+Review the plan, files, and diff in the UI.
+4. Manual fixing with draft PR in Docker
+Use this when you want to manually submit a problem from the UI and have AIDE open a draft PR after a successful fix.
+
+Open http://localhost:18601.
+Paste the GitHub repository URL.
+Describe the issue clearly.
+Check Open a draft Pull Request if the fix succeeds.
+Confirm repository owner, repository name, and base branch.
+Click Run AIDE.
+This uses GITHUB_TOKEN from .env inside the API container. The token must have repository write permissions.
+
+5. GitHub webhook automation with Docker
+Use this when you want new GitHub issues to trigger AIDE automatically.
+
+Keep Docker Compose running:
+
+docker compose up
+In another terminal, expose the API with a tunnel:
+
+cloudflared tunnel --url http://localhost:8000
+Cloudflare will print a URL like:
+
+https://your-random-name.trycloudflare.com
+Your GitHub webhook payload URL is:
+
+https://your-random-name.trycloudflare.com/api/webhook/github
+In the target GitHub repository, go to Settings -> Webhooks -> Add webhook and use:
+
+Payload URL: https://your-random-name.trycloudflare.com/api/webhook/github
+Content type: application/json
+Secret: same value as GITHUB_WEBHOOK_SECRET in .env
+Events: select Issues
+Active: enabled
+Then open a brand-new GitHub issue. Only newly opened issues trigger the current webhook flow.
+
+Example issue:
+
+Title: Fix syntax errors in helper.py
+Body: Only fix helper.py. There is a syntax error preventing execution.
+Expected result:
+
+AIDE comments that it started
+AIDE fixes the code
+AIDE opens a draft PR
+AIDE comments the PR link back on the issue
+Option 2: Run Without Docker
+Use this path if you want to develop directly with Python and your local virtual environment.
+
+1. Start Ollama
+Skip this step if you are not using LLM_PROVIDER=ollama.
+
+ollama serve
+If the model is not installed yet:
+
+ollama pull qwen2.5-coder:7b
+2. Start the backend API
+In one terminal:
+
+uvicorn api.main:app --host 0.0.0.0 --port 8000
+Health check:
+
+http://localhost:8000/api/status
+Expected response:
+
+{"status":"ok","service":"Autonomous AI Engineer","version":"1.0.0","active_jobs":0}
+3. Start the Streamlit frontend
+In another terminal:
+
+streamlit run frontend/app.py
+Open:
+
+http://localhost:8501
+The frontend talks to the API at http://localhost:8000 by default.
+
+4. Manual fixing without PR without Docker
+Open http://localhost:8501.
+Paste the GitHub repository URL.
+Describe the issue clearly.
+Leave Open a draft Pull Request if the fix succeeds unchecked.
+Click Run AIDE.
+Review the local job output yourself.
+5. Manual fixing with draft PR without Docker
+Open http://localhost:8501.
+Paste the GitHub repository URL.
+Describe the issue clearly.
+Check Open a draft Pull Request if the fix succeeds.
+Confirm repository owner, repository name, and base branch.
+Click Run AIDE.
+This requires GITHUB_TOKEN in .env with repository write permissions.
+
+6. GitHub webhook automation without Docker
+Keep the backend API running:
+
+uvicorn api.main:app --host 0.0.0.0 --port 8000
+In another terminal, expose it with Cloudflare Tunnel:
+
+cloudflared tunnel --url http://localhost:8000
+Use the generated tunnel URL as your GitHub webhook payload URL with /api/webhook/github appended.
+
+Example:
+
+https://your-random-name.trycloudflare.com/api/webhook/github
+Then configure the GitHub webhook with:
+
+Content type: application/json
+Secret: same value as GITHUB_WEBHOOK_SECRET in .env
+Events: select Issues
+Active: enabled
+Open a new GitHub issue to trigger AIDE.
+
+Future Improvements
+Multi-file reasoning improvements
+Better test generation
+CI/CD integration
+Performance optimization for large repos
+
+
+---
+
+TITLE: Adaptive Authentication System
+CATEGORY: PROJECT WORK
+
+ Live Frontend: https://adaptive-auth-frontend.onrender.com
+🌐 Live API: https://adaptive-auth-system.onrender.com/docs
+📦 GitHub Backend: https://github.com/pwnFirstGit/Adaptive-Auth-System
+📦 GitHub Frontend: https://github.com/pwnFirstGit/adaptive-auth-frontend
+
+
+ What Makes This Different
+Most login systems just check username and password.
+
+This system goes further — it analyzes behavior on every login:
+
+Signal	Example	Risk Added
+New device	First login from iPhone	+20
+Location change	India → Russia in 5 min	+40
+Unusual time	Always logs in at 9AM, now 3AM	+10
+Failed attempts	10 wrong passwords then success	+30
+Rate abuse	50 attempts in 60 seconds	+50
+Decision Engine:
+
+Score 0–29   → Allow login directly ✅
+Score 30–99  → Send OTP to email → verify before access 📧
+Score 100+   → Block login completely ❌
+🔄 Complete Login Flow
+User submits email + password
+          ↓
+Password verified against bcrypt hash
+          ↓
+Risk Engine collects signals:
+  ├── IP address
+  ├── Device fingerprint (Browser + OS)
+  ├── Geolocation (ip-api.com)
+  └── Login time
+          ↓
+Compare with past behavior (PostgreSQL)
+Check rate limit (Redis)
+          ↓
+Calculate Risk Score
+          ↓
+   ┌──────────────────────────────┐
+   │ Score < 30  → Issue JWT      │
+   │ Score 30-99 → Send OTP email │
+   │ Score 100+  → Block login    │
+   └──────────────────────────────┘
+          ↓
+If OTP required:
+  User receives 6-digit code via email
+  Submits to /auth/verify-otp
+  On success → Issue JWT token
+          ↓
+Dashboard: View login history + risk scores
+🏗️ Architecture
+┌─────────────────────────────────────────────────────────────┐
+│                     CLIENT BROWSER                          │
+│  (https://adaptive-auth-frontend.onrender.com)             │
+│  - React.js + Vite                                         │
+│  - Axios for API calls                                     │
+│  - Tailwind CSS styling                                    │
+└────────────────────────┬────────────────────────────────────┘
+                         │ HTTPS
+                         ↓
+┌─────────────────────────────────────────────────────────────┐
+│                   BACKEND API (FastAPI)                      │
+│  (https://adaptive-auth-system.onrender.com)               │
+│                                                              │
+│  Risk Engine ──→ Redis (rate limiting + OTP storage)       │
+│       ↓         ──→ ip-api.com (geolocation)               │
+│       ↓         ──→ SendGrid (OTP email delivery)          │
+│       ↓                                                      │
+│  PostgreSQL (users, login history, devices)                │
+└─────────────────────────────────────────────────────────────┘
+⚙️ Tech Stack
+Layer	Technology
+Frontend Framework	React 18 + Vite
+Frontend Styling	Tailwind CSS
+HTTP Client	Axios
+Routing	React Router v6
+Backend Framework	FastAPI (Python)
+Database	PostgreSQL 15
+Cache	Redis 7
+ORM	SQLAlchemy 2.0
+Authentication	JWT (python-jose)
+Password Hashing	bcrypt (passlib)
+Data Validation	Pydantic v2
+Geolocation	ip-api.com
+Email Delivery	SendGrid
+Frontend Deployment	Render (Node)
+Backend Deployment	Render (Python)
+📁 Project Structure
+Backend
+AdaptiveAuthSystem/
+├── app/
+│   ├── main.py                   # FastAPI entry point + CORS config
+│   ├── database.py               # PostgreSQL connection
+│   ├── models.py                 # Database table definitions
+│   ├── schemas.py                # Request/Response shapes
+│   ├── routers/
+│   │   ├── auth.py               # /signup, /login, /verify-otp
+│   │   └── user.py               # Protected user endpoints
+│   ├── services/
+│   │   ├── risk_engine.py        # Core risk scoring logic 🔥
+│   │   ├── geo_service.py        # IP → location lookup
+│   │   ├── device_service.py     # Device fingerprinting
+│   │   └── email_service.py      # OTP email via SendGrid
+│   └── utils/
+│       ├── hashing.py            # bcrypt password hashing
+│       ├── jwt.py                # JWT token management
+│       └── otp.py                # OTP generate/store/verify
+├── requirements.txt
+├── .env                          # local secrets (not in git)
+├── Procfile                      # Render start command
+└── docker-compose.yml            # local PostgreSQL + Redis
+Frontend
+adaptive-auth-frontend/
+├── src/
+│   ├── api/
+│   │   └── axios.js              # API client with baseURL
+│   ├── pages/
+│   │   ├── Landing.jsx           # Home page
+│   │   ├── Login.jsx             # Login + OTP verification
+│   │   ├── Signup.jsx            # User registration
+│   │   └── Dashboard.jsx         # User profile + login history
+│   ├── App.jsx                   # Routing setup
+│   ├── App.css                   # Global styles
+│   ├── main.jsx                  # React entry point
+│   └── index.css                 # Tailwind CSS
+├── public/
+├── package.json                  # Dependencies + scripts
+├── vite.config.js                # Vite configuration
+└── tailwind.config.js            # Tailwind CSS config
+🗄️ Database Schema
+users
+├── id (PK), email, password_hash, is_active, created_at
+
+login_history  ← powers the risk engine
+├── id (PK), user_id (FK), ip_address, location
+├── device, login_time, status, risk_score
+
+known_devices
+├── id (PK), user_id (FK), device_hash, last_used
+
+failed_attempts
+├── id (PK), user_id (FK), ip_address, attempted_at
+🔌 API Endpoints
+Authentication (Public)
+Method	Endpoint	Description
+POST	/api/auth/signup	Register a new user
+POST	/api/auth/login	Login + run risk engine
+POST	/api/auth/verify-otp	Submit OTP to complete login
+Protected Routes (JWT Required)
+Method	Endpoint	Description
+GET	/api/user/me	Get current user profile
+GET	/api/user/me/login-history	Last 10 logins with risk scores
+📦 Sample API Responses
+POST /api/auth/login — Low Risk (allow)
+
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIs......",
+  "token_type": "bearer",
+  "action": "allow",
+  "risk_assessment": {
+    "user_id": 1,
+    "risk_score": 0,
+    "reasons": ["No suspicious activity detected"]
+  }
+}
+POST /api/auth/login — Medium Risk (OTP triggered)
+
+{
+  "action": "require_otp",
+  "otp_token": "eyJhbGciOiJIUzI1NiIs......",
+  "message": "OTP sent to your registered email"
+}
+POST /api/auth/verify-otp — Success
+
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIs......",
+  "token_type": "bearer",
+  "message": "OTP verified. Login successful."
+}
+GET /api/user/me/login-history — Login History
+
+[
+  {
+    "id": 1,
+    "login_time": "2026-05-03T20:45:00",
+    "ip_address": "203.0.113.45",
+    "location": "Imphal, India",
+    "device": "Chrome on Windows",
+    "risk_score": 0,
+    "status": "success"
+  }
+]
+🚀 Run Locally
+Prerequisites
+Backend: Python 3.11+, Docker Desktop
+Frontend: Node.js 18+, npm/yarn
+Backend Setup
+1. Clone the backend repo
+
+git clone https://github.com/pwnFirstGit/Adaptive-Auth-System.git
+cd Adaptive-Auth-System
+2. Create virtual environment
+
+python -m venv venv
+source venv/bin/activate  # Mac/Linux
+venv\Scripts\activate     # Windows
+3. Install dependencies
+
+pip install -r requirements.txt
+4. Set up environment variables
+
+Create a .env file:
+
+DATABASE_URL=postgresql://admin:secret@localhost:5432/authdb
+REDIS_URL=redis://localhost:6379
+SECRET_KEY=your-super-secret-key
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+SENDGRID_API_KEY=your-sendgrid-api-key
+EMAIL_ADDRESS=your-verified-sender@gmail.com
+5. Start PostgreSQL and Redis
+
+docker-compose up -d
+6. Run the backend server
+
+uvicorn app.main:app --reload
+Backend: http://127.0.0.1:8000
+API Docs: http://127.0.0.1:8000/docs
+
+Frontend Setup
+1. Clone the frontend repo
+
+git clone https://github.com/pwnFirstGit/adaptive-auth-frontend.git
+cd adaptive-auth-frontend
+2. Install dependencies
+
+npm install
+3. Create environment variables (optional)
+
+Create .env.local:
+
+VITE_API_URL=http://localhost:8000
+4. Run development server
+
+npm run dev
+Frontend: http://localhost:5173
+
+5. Build for production
+
+npm run build
+npm start
+🚀 Deploy to Production
+Backend Deployment (Render)
+Push to GitHub: git push
+Go to Render Dashboard
+Create New Web Service
+Connect your GitHub repo
+Configure:
+Build Command: pip install -r requirements.txt
+Start Command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+Add environment variables in Render settings
+Deploy! ✅
+Frontend Deployment (Render)
+Push to GitHub: git push
+Go to Render Dashboard
+Create New Web Service
+Connect your GitHub repo
+Configure:
+Environment: Node
+Build Command: npm install && npm run build
+Start Command: npm start
+Publish directory: dist
+Add environment variable: VITE_API_URL=https://your-backend.onrender.com
+Deploy! ✅
+🔒 Security Features
+✅ Passwords never stored in plain text (bcrypt hashed)
+✅ JWT tokens expire after 30 minutes
+✅ OTP expires after 5 minutes (stored in Redis)
+✅ OTP deleted immediately after use
+✅ Brute force protection via Redis rate limiting
+✅ Risk scoring blocks suspicious logins automatically
+✅ Device fingerprint stored as MD5 hash
+✅ CORS configured to allow only trusted origins
+✅ No sensitive data exposed in API responses
+✅ HTTPS enforced in production
+🧠 How the Risk Engine Works
+Login Request Arrives
+        ↓
+Collect Signals:
+  ├── IP Address
+  ├── Device Fingerprint (Browser + OS)
+  ├── Geolocation (via ip-api.com)
+  └── Login Timestamp
+        ↓
+Compare With Past Behavior (PostgreSQL):
+  ├── Last known location
+  ├── Known devices list
+  ├── Past login times
+  └── Failed attempt history
+        ↓
+Check Real-time Signals (Redis):
+  └── Login attempts in last 60 seconds
+        ↓
+Calculate Risk Score (0-100+)
+        ↓
+Decision:
+  • 0-29   → Allow login directly
+  • 30-99  → Send OTP to email
+  • 100+   → Block login
+        ↓
+Response to Frontend + Login History Updated
+📊 Features
+Authentication
+✅ Sign up with email/password
+✅ Secure login with risk detection
+✅ OTP verification for suspicious activity
+✅ JWT token-based sessions
+✅ Logout functionality
+Risk Detection
+✅ IP address tracking
+✅ Geolocation analysis
+✅ Device fingerprinting
+✅ Login time pattern analysis
+✅ Failed attempt tracking
+✅ Rate limiting (brute force protection)
+User Dashboard
+✅ View profile information
+✅ Login history with risk scores
+✅ Risk level indicators (🟢 Safe, 🟡 Low, 🟠 Medium, 🔴 High)
+✅ Device and location information
+✅ Real-time risk assessment
+🧪 Testing
+Test Accounts
+Create a test account:
+
+Go to signup page
+Enter email and password
+Verify email (or use test email)
+Login from same location/device = Low risk ✅
+Login from different location = OTP required 📧
+API Testing
+Use Swagger UI at: https://adaptive-auth-system.onrender.com/docs
+
+Or use cURL:
+
+# Sign up
+curl -X POST https://adaptive-auth-system.onrender.com/api/auth/signup \
+  -H "Content-Type: application/json" \
+  -d '{"email":"test@example.com","password":"password123"}'
+
+# Login
+curl -X POST https://adaptive-auth-system.onrender.com/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"test@example.com","password":"password123"}'
+📝 Environment Variables
+Backend (.env)
+DATABASE_URL=postgresql://user:password@host:5432/db
+REDIS_URL=redis://localhost:6379
+SECRET_KEY=your-secret-key
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+SENDGRID_API_KEY=your-api-key
+EMAIL_ADDRESS=noreply@example.com
+Frontend (.env.local)
+VITE_API_URL=https://your-backend-url.onrender.com
+🐛 Troubleshooting
+CORS Errors
+Make sure backend's allow_origins includes your frontend URL
+Check that both frontend and backend are deployed to the same region
+OTP Not Received
+Check SendGrid API key in backend .env
+Verify email address is SendGrid verified sender
+Login Blocked by Risk Detection
+Try logging in from same location/device as before
+Or wait 5 minutes and try again (rate limit reset)
+Backend Not Responding
+Check Render service is running (may be on free tier and spinning down)
+Visit API docs to wake it up: https://adaptive-auth-system.onrender.com/docs
+📚 Learning Resources
+FastAPI Docs
+React Documentation
+PostgreSQL Tutorial
+JWT Explained
+👨‍💻 Author
+Pawan Kumar Dangi
+
+GitHub: @pwnFirstGit
+Location: Imphal, Manipur, India 🇮🇳
+📄 License
+MIT License - Feel free to use this project for learning and development!
+
+🎉 Status
+✅ FULLY DEPLOYED TO PRODUCTION
+
+Frontend: https://adaptive-auth-frontend.onrender.com
+Backend: https://adaptive-auth-system.onrender.com
+Database: PostgreSQL on Render
+Cache: Redis configured
+Email: SendGrid integration active
+Ready for use! 🚀
+
+
+---
+
+TITLE:AI Research Agent
+CATEGORY:PROJECT WORK
+
+GITHUB LINK: https://github.com/pwnFirstGit/Research_Agent_gemini
+A command-line research assistant that takes a question, uses Google's Gemini model, and returns a structured research report with a summary, key findings, and sources.
+
+📌 Project Description
+Accepts a research question as a command-line argument and returns a well-structured report (Summary, Key Findings, Sources).
+Uses a strict system prompt to force the model into a consistent, clean output format instead of free-form rambling answers.
+Built on Google's google-genai SDK, making it lightweight with minimal dependencies.
+Designed as a simple, extensible base project — grounding, streaming, or multi-model support can be added later.
+🛠️ Tech Stack
+Tech	How it's used in this project
+Python 3.11	Core language the entire script is written in.
+google-genai	Official Python SDK used to call the Gemini API and generate the research report.
+python-dotenv	Loads the GEMINI_API_KEY securely from a local .env file instead of hardcoding it.
+Gemini API (gemini-3.1-flash-lite)	The LLM that actually processes the question and generates the report content.
+🔑 How to Create and Use the API Key
+Go to Google AI Studio and sign in with your Google account.
+Click on "Get API Key" → "Create API Key" and copy the generated key.
+In the project root, create a file named .env (this file is git-ignored and should never be committed).
+Add your key to it in the following format:
+GEMINI_API_KEY=your_api_key_here
+The script automatically loads this key at runtime using load_dotenv() and passes it to genai.Client(api_key=...).
+⚠️ Challenges I Faced
+The biggest issue was this single line in the config:
+tools=[types.Tool(google_search=types.GoogleSearch())]
+It kept throwing errors repeatedly, and it took me 2–3 hours to pin down that this line itself was the actual problem.
+Along the way, I suspected the issue was with the model I was using, thinking it might not be available on the free tier — so I tried switching between a few different Gemini models, but the error persisted regardless.
+Eventually figured out the tool/grounding configuration was the culprit. Commenting it out fixed the issue immediately, and the script started working correctly.
+The actual error I kept running into (for reference):
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED.
+{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details...'}}
+Lesson learned: a 429 RESOURCE_EXHAUSTED error can be misleading — it looked like a plan/billing/model-availability issue, but was actually tied to the extra tool (Google Search grounding) hitting a separate quota, not the base generation call.
+▶️ How to Run This Project on Your System
+Clone the repository
+git clone https://github.com/pwnFirstGit/Research_Agent_gemini.git
+cd research-agent
+Create and activate a virtual environment
+python3 -m venv venv
+source venv/bin/activate      # on macOS/Linux
+venv\Scripts\activate         # on Windows
+Install dependencies
+pip install -r requirements.txt
+Add your API key
+Create a .env file in the project root and add:
+GEMINI_API_KEY=your_api_key_here
+Run the script with a research question as an argument
+python research_agent.py "Explain LangChain, its components, and its applications"
+📸 Sample Output
+Sample Output
+
+(venv) pawan@Pawans-MacBook-Air research-agent % python research_agent.py "Explain LangChain, its components, and its applications"
+Researching: Explain LangChain, its components, and its applications
+
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+## Summary
+LangChain is an open-source framework designed to facilitate the development of applications powered by Large Language Models (LLMs) by connecting them to external data sources and computational tools. It simplifies the orchestration of complex workflows, allowing developers to create "chains" of actions that enable LLMs to reason, interact with APIs, and maintain memory across interactions.
+
+## Key Findings
+- **Core Components:** The framework is built on several foundational modules, including **Model I/O** (managing prompts and outputs), **Retrieval** (connecting to user data like PDFs or databases), **Chains** (linking components to execute sequences), **Agents** (letting the LLM decide which tools to call), and **Memory** (persisting state between calls) [source: langchain.com]
+- **Modular Architecture:** LangChain functions as a modular toolkit, allowing developers to use individual components or pre-built chains to perform specific tasks without writing complex integration code from scratch [source: python.langchain.com]
+- **Common Applications:** The framework is widely used to build Retrieval-Augmented Generation (RAG) systems, autonomous agents that can browse the web or execute code, chatbots with persistent conversation history, and data extraction pipelines for unstructured text [source: docs.langchain.com]
+- **Integration Ecosystem:** It provides hundreds of integrations with third-party providers, including vector databases (e.g., Pinecone, Milvus), cloud providers (AWS, Google Cloud), and various proprietary and open-source LLM providers [source: langchain.com]
+
+## Sources
+1. LangChain Documentation – https://python.langchain.com/docs/introduction/
+2. LangChain Official Website – https://www.langchain.com/
+
+🚀 Possible Future Improvements
+Re-enable and properly configure Google Search grounding (types.GoogleSearch()) once quota/billing is set up correctly.
+Add support for exporting the report to a file (Markdown/PDF) instead of just printing to console.
+Add a --model flag to let users switch between Gemini models at runtime.
+Add basic error handling/retry messaging specifically for 429 quota errors so it's clearer to the user what went wrong.
+
+
+---
+
+TITLE:AI vs Human Code Classifier
+CATEGORY: project work
+
+github link : https://github.com/pwnFirstGit/AiHumanCodeClassifier
+
+AI vs Human Code Classifier
+A CodeBERT-based binary classifier for detecting whether source code is Human-Written or AI-Generated.
+
+This project uses the SemEval-2026 Task 13 dataset and explores fine-tuning, dataset scaling, and model generalization on unseen code.
+
+🎯 Project Overview
+The project follows this workflow:
+
+SemEval-2026 Dataset
+        ↓
+Data Cleaning & Balancing
+        ↓
+CodeBERT Fine-tuning
+        ↓
+60K → 120K Experiments
+        ↓
+Evaluation
+        ↓
+New Data Testing & Error Analysis
+The main goal was not only to achieve high validation performance, but also to investigate how well the model generalizes to new and unseen code.
+
+🧠 Model
+Model: microsoft/codebert-base
+Task: Binary Classification
+Classes: Human (0) / AI (1)
+Max sequence length: 256
+Batch size: 32
+Learning rate: 2e-5
+Epochs: 3
+Framework: PyTorch + Hugging Face Transformers
+GPU: NVIDIA Tesla T4
+📊 Dataset
+Primary dataset:
+
+SemEval-2026 Task 13
+
+The experiments focused on Python code and used balanced Human/AI subsets.
+
+Two fine-tuning experiments were performed:
+
+60K samples
+120K samples
+🧪 Results
+60K Experiment
+Metric	Result
+Validation Accuracy	99.35%
+Macro F1	99.35%
+ROC-AUC	0.9991
+Validation Samples	6,000
+Confusion Matrix
+
+                 Predicted
+              Human     AI
+Actual Human   2985      15
+       AI        24    2976
+120K Experiment
+Metric	Result
+Validation Accuracy	99.42%
+Macro F1	99.42%
+ROC-AUC	0.9992
+Validation Samples	12,000
+Confusion Matrix
+
+                 Predicted
+              Human     AI
+Actual Human   5970      30
+       AI        40    5960
+60K → 120K
+Increasing the dataset from 60K to 120K resulted in a small improvement:
+
+60K   → 99.35% Accuracy
+120K  → 99.42% Accuracy
+🔍 Generalization Experiment
+The model was also tested on additional unseen data.
+
+Metric	Result
+Samples	2,678
+Accuracy	55.79%
+Incorrect Predictions	1,184
+The large drop from ~99% validation accuracy to 55.79% on new data highlighted a significant generalization/distribution-shift problem.
+
+Error analysis showed that the model strongly tended to classify samples from this distribution as AI-generated.
+
+🌐 Additional Human-Code Collection
+An attempt was made to collect independent human-written Python code from Codeforces for further evaluation.
+
+Approximately 209 samples collected/reported
+208 samples present in the final saved dataset
+The relatively small dataset limited the strength of conclusions from this experiment.
+
+🛠️ Tech Stack
+Python
+PyTorch
+Hugging Face Transformers
+CodeBERT
+Hugging Face Datasets
+Scikit-learn
+Pandas
+NumPy
+Matplotlib
+Jupyter Notebook
+📂 Repository Structure
+AiHumanCodeClassifier/
+│
+├── Code_Dataset/
+├── phase1-60k/
+├── phase-1-120k/
+├── testingOnNewData-9April/
+├── data_collection.ipynb
+├── my_collected_data.csv
+└── README.md
+💡 Key Learnings
+Fine-tuned a transformer model for source-code classification.
+Worked with large-scale code datasets.
+Investigated the effect of increasing training data.
+Performed detailed model evaluation and error analysis.
+Identified a significant validation-to-real-world generalization gap.
+Explored independent human-code data collection.
+⚠️ Limitations
+The model's high validation performance does not guarantee reliable detection on arbitrary real-world code.
+
+AI-code detection is sensitive to:
+
+Dataset distribution
+Coding style
+Different LLMs
+Human-edited AI code
+Programming language
+Therefore, predictions should be treated as classification results rather than definitive proof of authorship.
+
+🚀 Future Work
+Larger independent human-code dataset
+Better Codeforces data collection
+Cross-dataset evaluation
+Support for multiple programming languages
+Evaluation across different LLMs
+Improved robustness to distribution shift
+Web/API deployment
+👨‍💻 Author
+Pawan Kumar Dangi
+
+GitHub · LinkedIn
+
+---
+
+TITLE:Portfolio
+CATEGORY:project work 
+
+github link: https://github.com/pwnFirstGit/portfolio/
+live link: https://pwnportfolio.netlify.app/
+Personal Portfolio
+A personal portfolio website built with React and Vite to introduce myself, highlight my technical skills, showcase projects, and provide contact information.
+
+Live Website
+View Portfolio
+
+Features
+Hero section with an introduction
+About section
+Technical skills showcase
+Projects section
+Contact section
+Navigation bar and smooth scrolling
+Dark-themed interface
+Tech Stack
+Frontend: React, JavaScript, CSS
+Build Tool: Vite
+Icons: React Icons
+Code Quality: ESLint
+Deployment: Netlify
+Getting Started
+Prerequisites
+Install Node.js and npm.
+
+Run Locally
+git clone https://github.com/pwnFirstGit/portfolio.git
+cd portfolio
+npm install
+npm run dev
+Open the local URL printed in your terminal.
+
+Available Commands
+Command	Description
+npm run dev	Start the development server
+npm run build	Build the production version
+npm run preview	Preview the production build
+npm run lint	Run ESLint
+Project Structure
+portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar
+│   │   ├── Hero
+│   │   ├── About
+│   │   ├── Skills
+│   │   ├── Projects
+│   │   └── Contact
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── eslint.config.js
+Component names above represent the components used by the app; file extensions are omitted.
+
+Author
+Pawan Kumar Dangi
+B.Tech, Computer Science and Engineering (AI) — IIIT Manipur
+
+
+---
+
+TITLE: About
+CATEGORY: about
+
+I am very optimistic, try to think critically, believe in process, hardwork. I like to wake up early in the morning and do some exercise and spend some time with nature. Believe in self study. I like to go gym, running, playing physical games. I am good at cricket, football and in sprint.i can also play badminton, table tennis, kabaddi, chess. My hobbies include cooking, singing, watching english movies, reading books, reading newspaper. I love my family and friends. I respect my nation and condemn the use of dirty politics about religion, cast, community. 
+
+---
+
+TITLE:Achievements
+CATEGORY:about
+
+My name was published in newspaper 2 time. First time as class 10 topper in  KVIS. Second time after getting third position in Maths stream in class 12.
+I was Head Boy ( School Captain ) of my School in KVIS in class 10. Class 10 was senior most class in KVIS.
+I won Bronze medal in relay race in Inter IIIT sports meet, Allahbad. And finalist of 100m sprint, 200m race and 400m race and got 4th and 5th position respectively. I was best runner of IIIT Manipur. But after my ACL ligament tear, during playing football , I lost the running spirit due to fear of injury again.
+
+---
+TITLE: Pawan - Skills
+CATEGORY: skills
+Pawan's technical skills, based on his projects:
+- Languages: Python (main language), JavaScript, SQL.
+- Backend: FastAPI, REST APIs, JWT authentication, PostgreSQL, Redis, SQLAlchemy.
+- Frontend: React, Vite, Tailwind CSS, Axios, React Router, Streamlit.
+- AI / LLM: RAG (retrieval-augmented generation), LLM agents, LangChain, FAISS vector search, sentence-transformers embeddings, Google Gemini API, Groq API, prompt engineering.
+- Tools and DevOps: Docker, Git and GitHub, GitHub API, python-dotenv, virtual environments.
+- Other: UAV telemetry and network simulation (OMNeT++) from his internship work.
